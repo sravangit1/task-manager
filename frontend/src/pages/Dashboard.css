@@ -1,0 +1,129 @@
+.dashboard-container {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px
+}
+
+.dashboard-header h2 {
+    margin: 0
+}
+
+.task-form {
+    background: var(--surface);
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.04);
+    margin-bottom: 20px;
+    border: 1px solid black
+}
+
+.task-form h3 {
+    margin-top: 0
+}
+
+.inputt {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background: var(--input-bg);
+    color: black
+}
+
+.textarea {
+    width: 100%;
+    min-height: 90px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background: var(--input-bg);
+    color: rgb(54, 51, 51)
+}
+
+.form-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 10px
+}
+
+.select {
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 8px;
+    background: rgb(255, 255, 255);
+    color: black
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px
+}
+
+.filters {
+    margin-bottom: 16px;
+
+}
+
+.filter-button {
+    padding: 8px 14px;
+    margin: 0 6px 6px 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: rgb(188, 188, 188);
+    cursor: pointer;
+}
+
+.task-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 10px;
+    background: var(--surface)
+}
+
+.task-title {
+    margin: 0 0 6px 0
+}
+
+.task-desc {
+    margin: 0 0 8px 0;
+    color: #000;
+}
+
+.btn-edit {
+    padding: 6px 12px;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #fff;
+    cursor: pointer;
+}
+
+.btn-delete {
+    padding: 6px 12px;
+    border: 1px solid #dc2626;
+    border-radius: 8px;
+    background: #dc2626;
+    color: #fff;
+    cursor: pointer;
+}
+
+.task-display {
+    margin-top: 20px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
